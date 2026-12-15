@@ -1,0 +1,6 @@
+{
+  "technique": "bit-plane",
+  "tool": "custom_bitplane_extractor",
+  "password": null,
+  "flag": "TARTARUS{bit_plane_abyss}"
+}
